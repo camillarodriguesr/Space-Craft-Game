@@ -1,0 +1,11 @@
+{
+    // Let the Java language server know about the JavaFX jars so imports/autocomplete resolve
+    "java.project.referencedLibraries": [
+        "/Users/pabloruiz/javafx-sdk-21.0.9/lib/*.jar"
+    ],
+    // If your source files are not under a 'src' folder, the Java extension will still pick up .java files
+    // but you can list explicit source folders here if you move files later.
+    "java.project.sourcePaths": [
+        "."
+    ]
+}
